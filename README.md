@@ -11,6 +11,20 @@ against a 56.51% baseline, with the ablation, the context attribution and all 33
 wrong marks classified in the repo. The README puts the gap to published neural work
 in the same table as its own number.
 
+### [nile-drift-agent](https://github.com/HimaFathy/nile-drift-agent)
+A repair agent for drifted CSV loads that refuses to guess. It profiles a file
+against a table contract, repairs only what it can verify, and escalates the rest.
+Across 34 injected drift scenarios it repairs every recoverable case exactly and
+escalates every unrecoverable one, with **zero** tables reported as repaired that
+were wrong - the number the harness exists to keep at zero.
+
+### [nile-llm-gateway](https://github.com/HimaFathy/nile-llm-gateway)
+Provider-fronting gateway for OpenAI-compatible chat completions: exact-match cache,
+request coalescing, retries that respect the provider's backpressure, circuit breaker,
+per-client rate limiting, load shedding and graceful drain. Adds 2.7 ms at p95 over a
+direct call, 0.95 cache hit rate on repeat traffic, and loses no request in a scripted
+429 storm.
+
 ### [nile-lakehouse](https://github.com/HimaFathy/nile-lakehouse)
 End-to-end medallion lakehouse (bronze / silver / gold) over NYC taxi data.
 Python, Polars, DuckDB, dbt Core with data tests, Streamlit dashboard, GitHub Actions CI.
