@@ -4,19 +4,34 @@ AI engineering student in Egypt. I build open-source data engineering, GenAI and
 
 ## Featured projects
 
-### [nile-lakehouse](https://github.com/7IMA2006/nile-lakehouse)
+### [nile-lakehouse](https://github.com/HimaFathy/nile-lakehouse)
 End-to-end medallion lakehouse (bronze / silver / gold) over NYC taxi data.
 Python, Polars, DuckDB, dbt Core with data tests, Streamlit dashboard, GitHub Actions CI.
 
-### [arabic-rag-platform](https://github.com/7IMA2006/arabic-rag-platform)
+### [arabic-rag-platform](https://github.com/HimaFathy/arabic-rag-platform)
 Production-shaped RAG platform for Arabic documents: Arabic-aware chunking,
 multilingual embeddings, Qdrant vector store, pluggable free LLMs (Groq / Ollama),
 offline evaluation harness, FastAPI.
 
-### [mlops-arabic-nlp](https://github.com/7IMA2006/mlops-arabic-nlp)
+### [mlops-arabic-nlp](https://github.com/HimaFathy/mlops-arabic-nlp)
 MLOps pipeline for an Egyptian Arabic dialect classifier: MLflow-tracked training,
 FastAPI serving, PSI drift monitoring, CI/CD with GitHub Actions.
 
+### [nileflow](https://github.com/HimaFathy/nileflow)
+Durable local DAG job engine on one SQLite file: fenced worker leases, retries,
+crash recovery proven with real killed processes, HTTP API and Prometheus metrics.
+
+### [nile-cdc](https://github.com/HimaFathy/nile-cdc)
+Transactional outbox replication with atomic checkpoints, crash recovery,
+tombstones and reconciliation. Synthetic data, not a production CDC claim.
+
+### [nile-features](https://github.com/HimaFathy/nile-features)
+Point-in-time feature retrieval: late corrections, availability clocks, TTL,
+frozen snapshots and leakage diagnostics.
+
+### [nile-eval](https://github.com/HimaFathy/nile-eval)
+Paired binary-model release diagnostics: split validation, abstention coverage,
+declared slices and approximate bootstrap intervals.
 ## Toolbox
 
 `Python` `SQL` `dbt` `DuckDB` `Polars` `FastAPI` `Qdrant` `MLflow` `scikit-learn` `Docker` `GitHub Actions`
