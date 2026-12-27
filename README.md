@@ -4,6 +4,13 @@ AI engineering student in Egypt. I build open-source data engineering, GenAI and
 
 ## Featured projects
 
+### [nile-tashkeel](https://github.com/HimaFathy/nile-tashkeel)
+Arabic diacritization from scratch: a CPU backoff tagger that restores the short
+vowels and case endings Arabic leaves out. 17.78% diacritic error rate on Tashkeela
+against a 56.51% baseline, with the ablation, the context attribution and all 33,268
+wrong marks classified in the repo. The README puts the gap to published neural work
+in the same table as its own number.
+
 ### [nile-lakehouse](https://github.com/HimaFathy/nile-lakehouse)
 End-to-end medallion lakehouse (bronze / silver / gold) over NYC taxi data.
 Python, Polars, DuckDB, dbt Core with data tests, Streamlit dashboard, GitHub Actions CI.
